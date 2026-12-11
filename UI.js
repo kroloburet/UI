@@ -282,7 +282,6 @@ window.UI = new class {
         focusForm: `UI_focus-form`,
         requiredForm: `UI_required-form`,
         readonlyForm: `UI_readonly-form`,
-        disabledForm: `UI_disabled-form`,
         formComponent: `UI_form-component`,
         formComponentControl: `UI_form-component-control`,
         InputFile: `UI_InputFile`,
