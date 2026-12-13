@@ -85,7 +85,6 @@
     --UI_mark-bg-color: #FFE54D;
     --UI_mark-mute-bg-color: #D6D6D6;
     --UI_link-color: #0764E6;
-    --UI_link-visited-color: #0764E6;
     --UI_link-hover-color: #0764E6;
     --UI_link-active-color: #0764E6;
     --UI_hr-border: 1px solid var(--UI_base-color);
@@ -383,7 +382,7 @@ a:where(:not(.UI_button, .UI_form-component-control)) {
 }
 
 a:where(:not(.UI_button, .UI_form-component-control):visited) {
-    color: var(--UI_link-visited-color);
+    color: var(--UI_link-visited-color, var(--UI_link-color));
 }
 
 a:where(:not(.UI_button, .UI_form-component-control):hover) {
