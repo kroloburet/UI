@@ -1066,13 +1066,15 @@ li ul, li ol {
 .UI_form-component :where(
     button, [type=button], [type=submit], [type=reset], .UI_form-component-control
 ) {
-    display: inline-block;
-    vertical-align: middle;
-    text-align: center;
+    display: inline-flex;
     align-items: center;
+    justify-content: center;
+    place-content: center;
+    align-self: stretch;
+    gap: .5em;
     margin: var(--UI_form-gap-top) var(--UI_form-gap-right) var(--UI_form-gap-bottom) 0;
     padding: var(--UI_button-paddingY) var(--UI_button-paddingX);
-    font-weight: 600;
+    font-weight: normal;
     font-size: var(--UI_button-font-size);
     line-height: var(--UI_button-line-height);
     color: var(--UI_button-font-color);
@@ -1226,7 +1228,7 @@ li ul, li ol {
 }
 
 .UI_fieldset > * {
-    margin: 0;
+    margin: 0!important;
 }
 
 .UI_fieldset :where(
@@ -1806,9 +1808,10 @@ dl.UI_Tabs-activated dd.UI_Tabs-show {
     padding: var(--control-item-gap) 0;
 }
 
+::placeholder,
 .UI_Select-control-placeholder {
     color: var(--UI_form-placeholder-color);
-    opacity: .5;
+    opacity: 1;
 }
 
 .UI_Select-control-item-text,
