@@ -1433,6 +1433,10 @@ li ul, li ol {
     visibility: hidden;
 }
 
+.UI_Hint:not(.UI_Hint-show) {
+    display: none;
+}
+
 .UI_Hint.UI_Hint-show {
     visibility: visible;
     z-index: var(--UI_base-overlay-elements-z-index);
